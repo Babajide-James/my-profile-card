@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>James Babajide | Profile Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <article data-testid="test-profile-card" class="profile-card">
+        <figure class="profile-avatar-container">
+          <img
+            src="my-profile.jpg"
+            alt="James Babajide"
+            data-testid="test-user-avatar"
+            class="profile-avatar"
+          />
+        </figure>
+
+        <div class="profile-content">
+          <header>
+            <h1 data-testid="test-user-name" class="profile-name">
+              James Babajide
+            </h1>
+            <p class="profile-title">Software Engineer</p>
+          </header>
+
+          <p data-testid="test-user-bio" class="profile-bio">
+            Dedicated Software Engineer specializing in cross-platform mobile
+            solutions and clean web architectures. I build consistent,
+            offline-first applications with a focus on performance and quality.
+          </p>
+
+          <section class="profile-time-section">
+            <h3>Current Local Time</h3>
+            <span
+              data-testid="test-user-time"
+              class="profile-time"
+              role="timer"
+              aria-live="polite"
+              aria-atomic="true"
+            ></span>
+          </section>
+
+          <nav class="profile-socials" aria-label="Social media links">
+            <ul data-testid="test-user-social-links" class="social-links-list">
+              <li>
+                <a
+                  href="https://wa.me/+2348021068914"
+                  data-testid="test-user-social-twitter"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Contact on WhatsApp"
+                >
+                  WhatsApp
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Babajide-James/"
+                  data-testid="test-user-social-github"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub Profile"
+                >
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/james-babajide"
+                  data-testid="test-user-social-linkedin"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn Profile"
+                >
+                  LinkedIn
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="profile-lists">
+            <section class="skills-section">
+              <h3 id="skills-heading">Technical Skills</h3>
+              <ul
+                data-testid="test-user-hobbies"
+                class="list"
+                aria-labelledby="skills-heading"
+              >
+                <li>Cross-platform Mobile Development</li>
+                <li>Frontend Engineering</li>
+                <li>Backend Development</li>
+                <li>Fullstack Web Solutions</li>
+              </ul>
+            </section>
+
+            <section class="qualities-section">
+              <h3 id="qualities-heading">Core Qualities</h3>
+              <ul
+                data-testid="test-user-dislikes"
+                class="list"
+                aria-labelledby="qualities-heading"
+              >
+                <li>Solution Driven</li>
+                <li>Clean Architectural Patterns</li>
+                <li>Zero Latency</li>
+                <li>Offline-first Thinking</li>
+                <li>Creativity</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </article>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
